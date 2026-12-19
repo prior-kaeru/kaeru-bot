@@ -12,9 +12,7 @@ Bot do servidor Onegai Kaeru, com recursos para a comunidade:
 
 Entre no servidor Onegai Kaeru: https://discord.gg/fqYh8Wbwt
 
-## Serviços
 
-- **Bot:** a partir de R$149
-- **Landing page:** R$97
 
-Pagamento só na entrega.
+
+
